@@ -1,0 +1,26 @@
+# 忽略Python编译产物
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 忽略IDE和编辑器文件
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# 忽略日志文件
+log/
+*.log
+
+# 忽略数据文件
+processed_data/
+
+# 忽略配置文件
+private_config.py
+
+# 忽略其他临时文件
+*.tmp
+*.temp
+.DS_Store
